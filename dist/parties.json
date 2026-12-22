@@ -1,0 +1,225 @@
+[
+  {
+    "name": "Bharatiya Janata Party",
+    "seats": 240,
+    "withCases": 94,
+    "cases": 494,
+    "corruption": [
+      {
+        "name": "Khan Saumitra",
+        "cases": 1,
+        "pages": [
+          170
+        ]
+      },
+      {
+        "name": "Adhikari Soumendu",
+        "cases": 2,
+        "pages": [
+          195,
+          196
+        ]
+      },
+      {
+        "name": "Dr Pradeep Kumar Panigrahy",
+        "cases": 1,
+        "pages": [
+          211
+        ]
+      },
+      {
+        "name": "Naveen Jindal",
+        "cases": 2,
+        "pages": [
+          284
+        ]
+      },
+      {
+        "name": "Ganesh Singh",
+        "cases": 1,
+        "pages": [
+          295
+        ]
+      },
+      {
+        "name": "V. Somanna",
+        "cases": 1,
+        "pages": [
+          466
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Indian National Congress",
+    "seats": 99,
+    "withCases": 49,
+    "cases": 345,
+    "corruption": [
+      {
+        "name": "Karti P Chidambaram",
+        "cases": 3,
+        "pages": [
+          268,
+          270
+        ]
+      },
+      {
+        "name": "Bachhav Shobha Dinesh",
+        "cases": 1,
+        "pages": [
+          296
+        ]
+      },
+      {
+        "name": "Adv Adoor Prakash",
+        "cases": 2,
+        "pages": [
+          415
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Samajwadi Party",
+    "seats": 37,
+    "withCases": 21,
+    "cases": 86,
+    "corruption": [
+      {
+        "name": "Babu Singh Kushwaha",
+        "cases": 17,
+        "pages": [
+          135,
+          136,
+          137,
+          138,
+          139,
+          140
+        ]
+      }
+    ]
+  },
+  {
+    "name": "All India Trinamool Congress",
+    "seats": 29,
+    "withCases": 13,
+    "cases": 19,
+    "corruption": [
+      {
+        "name": "Bandyopadhyay Sudip",
+        "cases": 1,
+        "pages": [
+          375
+        ]
+      },
+      {
+        "name": "Kakoli Ghosh Dastidar",
+        "cases": 1,
+        "pages": [
+          448
+        ]
+      },
+      {
+        "name": "Sougata Ray",
+        "cases": 1,
+        "pages": [
+          458
+        ]
+      },
+      {
+        "name": "Mahua Moitra",
+        "cases": 1,
+        "pages": [
+          464
+        ]
+      },
+      {
+        "name": "Prasun Banerjee",
+        "cases": 1,
+        "pages": [
+          467
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dravida Munnetra Kazhagam",
+    "seats": 22,
+    "withCases": 13,
+    "cases": 54,
+    "corruption": [
+      {
+        "name": "Raja A",
+        "cases": 1,
+        "pages": [
+          287
+        ]
+      },
+      {
+        "name": "Dm Kathir Anand",
+        "cases": 1,
+        "pages": [
+          291
+        ]
+      },
+      {
+        "name": "Kanimozhi Karunanidhi",
+        "cases": 1,
+        "pages": [
+          314
+        ]
+      },
+      {
+        "name": "Dayanidhi Maran",
+        "cases": 1,
+        "pages": [
+          334
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Telugu Desam Party",
+    "seats": 16,
+    "withCases": 8,
+    "cases": 39,
+    "corruption": []
+  },
+  {
+    "name": "Janata Dal (United)",
+    "seats": 12,
+    "withCases": 2,
+    "cases": 2,
+    "corruption": []
+  },
+  {
+    "name": "Shiv Sena (Uddhav Balasaheb Thackeray)",
+    "seats": 9,
+    "withCases": 3,
+    "cases": 9,
+    "corruption": []
+  },
+  {
+    "name": "Nationalist Congress Party – Sharadchandra Pawar",
+    "seats": 8,
+    "withCases": 2,
+    "cases": 38,
+    "corruption": []
+  },
+  {
+    "name": "Shiv Sena",
+    "seats": 7,
+    "withCases": 5,
+    "cases": 14,
+    "corruption": [
+      {
+        "name": "Bhumare Sandipanrao Asaram",
+        "cases": 1,
+        "pages": [
+          332
+        ]
+      }
+    ]
+  }
+]

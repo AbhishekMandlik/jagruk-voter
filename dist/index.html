@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore India’s 2024 Lok Sabha results, candidate disclosures and parliamentary records.">
+<title>Jagruk Voter | Lok Sabha Election Explorer</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="mast"><div class="wrap top"><a class="brand" href="./"><span aria-hidden="true">✓</span> Jagruk Voter</a><nav aria-label="Main"><a href="#explore">Explore</a><a href="parties.html">Party comparison</a><a href="#sources">Sources</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">INDIA · LOK SABHA 2024</p>
+<h1>Know who stood<br>for your seat.</h1>
+<p class="intro">Explore election results, compare candidate disclosures and find the records behind your elected representative’s work.</p>
+<form class="finder" id="explore">
+<label>State or union territory<select id="state"></select></label>
+<label>Constituency<select id="seat"></select></label>
+</form>
+</div></section>
+<section class="wrap results" aria-labelledby="seat-title">
+<div class="title"><div><p class="eyebrow" id="location"></p><h2 id="seat-title">Loading results…</h2></div><p class="edition">2024 general election</p></div>
+<div id="summary" class="summary"></div>
+<p class="hint" id="work-links"></p>
+<h3>All candidates</h3>
+<p class="hint">Affidavit figures are self-declared at nomination. Check court records for current status or outcomes. A dash means the information is unavailable here.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Candidate results and disclosures"><table>
+<thead><tr><th scope="col">Candidate</th><th scope="col">Votes</th><th scope="col">Vote share</th><th scope="col">Declared assets</th><th scope="col">Declared cases</th><th scope="col">References</th></tr></thead>
+<tbody id="candidates"></tbody></table></div>
+<p class="hint" id="nota"></p>
+</section>
+<section class="wrap sources" id="sources" aria-labelledby="sources-title"><p class="eyebrow">PUBLIC RECORDS</p><h2 id="sources-title">Follow the evidence</h2>
+<div class="source-grid">
+<article><h3>Cases and disclosures</h3><p>Affidavits can include case numbers, courts and offences, including corruption charges where disclosed. Use matching court records to check whether a case is pending or disposed.</p><a href="https://affidavit.eci.gov.in/">ECI candidate affidavits</a><a href="https://myneta.info/LokSabha2024/">ADR / MyNeta candidate index</a><a href="https://services.ecourts.gov.in/ecourtindia_v6/">eCourts case status</a></article>
+<article><h3>Work in Parliament</h3><p>Find questions, debates, attendance and private member bills. Use the current roster to verify who represents a seat today.</p><a href="https://prsindia.org/mptrack">PRS MP Track</a><a href="https://sansad.in/ls/members">Current Lok Sabha members</a><a href="https://sansad.in/rs/members">Current Rajya Sabha members</a></article>
+<article><h3>Local projects</h3><p>Use MPLADS records to look up projects recommended by MPs and check their implementation status.</p><a href="https://mplads.gov.in/">Official MPLADS portal</a></article>
+</div>
+</section>
+</main>
+<footer><div class="wrap top"><strong>Jagruk Voter</strong><small>Independent civic information · India</small></div></footer>
+</body>
+</html>
