@@ -1,0 +1,26 @@
+.ask-search{display:grid;gap:8px;max-width:650px;margin-bottom:22px}
+.ask-search label{font-weight:700}
+.ask-search input{font:inherit;border:1px solid #bccdc3;border-radius:8px;padding:12px 14px;background:#fff;color:var(--ink)}
+.ask-search input:focus-visible,.ask-workspace button:focus-visible,.ask-topics button:focus-visible,.ask-matches button:focus-visible{outline:3px solid #a06414;outline-offset:3px}
+.ask-search .hint{margin:0}
+.ask-matches{list-style:none;display:grid;gap:6px;margin:0;padding:0}
+.ask-matches:empty{display:none}
+.ask-matches button,.ask-topics button{width:100%;text-align:left;font:inherit;border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:#fff;color:var(--ink);cursor:pointer}
+.ask-matches button:hover,.ask-topics button:hover{background:var(--mint)}
+.ask-matches small{display:block;color:var(--muted);font-size:.875rem;margin-top:3px}
+.ask-grid{display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,2.55fr);gap:18px;align-items:start}
+.ask-questions h2{font:700 1rem/1.25 system-ui,sans-serif;letter-spacing:0;margin:0 0 10px}
+.ask-topics{display:grid;gap:8px}
+.ask-topics button[aria-pressed=true]{background:var(--mint);border-color:#6f9a84;font-weight:700}
+.ask-answer{min-width:0;padding:clamp(16px,3vw,27px);border:1px solid var(--line);border-radius:12px;background:white}
+.ask-answer h2{font-size:clamp(1.75rem,4vw,2.65rem);margin-bottom:14px}
+.ask-answer p:not(.eyebrow){line-height:1.6;margin:12px 0}
+.ask-answer h3{font-size:1.04rem;margin:19px 0 8px}
+.ask-answer ul{padding-left:22px}
+.ask-answer li{margin:7px 0;line-height:1.45}
+.ask-table{min-width:430px}
+.ask-table th[scope=row]{white-space:normal;min-width:140px;background:#fff}
+.ask-source-list{display:flex;flex-wrap:wrap;gap:8px 17px;padding:0!important;list-style:none;margin:0}
+.ask-source-list li{margin:0}
+.ask-answer #ask-sources:not(:empty){border-top:1px solid var(--line);margin-top:20px;padding-bottom:3px}
+@media(max-width:680px){.ask-grid{grid-template-columns:1fr}.ask-topics{grid-template-columns:repeat(2,minmax(0,1fr))}}

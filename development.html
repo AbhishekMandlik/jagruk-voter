@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFBSHK7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Follow MPLADS funds and local works for each Lok Sabha constituency.">
+<title>Development Tracker | Jagruk Voter</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dashboards.css">
+<script src="dashboards.js" defer></script>
+<link rel="canonical" href="https://abhishekmandlik.github.io/jagruk-voter/development.html">
+</head>
+<body data-dashboard="development">
+<header class="mast"><div class="wrap top"><a class="brand" href="./"><span aria-hidden="true">✓</span> Jagruk Voter</a><nav aria-label="Main"><a href="./#explore">Explore</a><a href="parties.html">Parties</a><a href="states.html">States</a><a href="map.html">Map</a><a href="mp-performance.html">MPs</a><a href="development.html" aria-current="page">Development</a><a href="participation.html">Turnout</a><a href="answers.html">Answers</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><p class="eyebrow">INDIA · LOK SABHA</p><h1>Where did the development money go?</h1><p class="intro">Follow MPLADS funds and local works for each Lok Sabha constituency.</p></div></section>
+<section class="wrap results" aria-labelledby="record-title">
+<div class="dash-controls">
+<label>State or union territory<select id="dash-state" disabled></select></label>
+<label>Constituency<select id="dash-seat" disabled></select></label>
+</div>
+<p id="dash-status" class="hint" role="status">Loading records…</p>
+<h2 id="record-title">Development Tracker</h2>
+<p class="hint" id="funds-note"></p>
+<div class="dash-metrics" id="metrics"></div>
+<p class="hint">Approved and pending counts cover the sanction list. Completed works come from the separate completion report. Coverage can differ between the two reports.</p>
+<h3>Projects in this constituency</h3>
+<div class="dash-controls project-controls">
+<label>Project status<select id="project-status"><option value="">All statuses</option><option value="pending">Pending completion</option><option value="Completed">Completed</option></select></label>
+<label>Find a project<input id="project-search" type="search" placeholder="Work, MP or reference"></label>
+</div>
+<p class="hint" id="project-count" role="status"></p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Development projects"><table class="dash-table"><thead><tr><th>Project and reference</th><th>Status</th><th>Approved amount</th><th>Paid to vendors</th></tr></thead><tbody id="project-rows"></tbody></table></div>
+<button class="dash-button" type="button" id="more-projects" hidden>Show more projects</button>
+<p class="dash-links" id="record-links"></p>
+</section>
+<section class="wrap sources" id="sources"><h2>Data sources</h2><p>The 18th Lok Sabha snapshot combines eSAKSHI’s allocation, sanctioned works, completion and expenditure reports. A successful vendor payment counts as both a release to the vendor and confirmed spending. Payments in process are shown separately. A separate constituency-level transfer total is unavailable in these reports. MPs recommend works and district authorities sanction and implement them.</p>
+<p class="dash-links"><a href="https://www.mplads.mospi.gov.in/digigov/dashboard.html">Official MPLADS eSAKSHI dashboard</a><a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2887_YqZH4s.pdf?source=lsapps">Parliamentary reply on digital fund flow</a></p></section>
+</main>
+<footer><div class="wrap top"><strong>Jagruk Voter</strong><small>Independent civic information · India</small></div></footer>
+</body></html>

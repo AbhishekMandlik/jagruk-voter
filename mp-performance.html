@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFBSHK7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="See who represents each constituency, what they did in Parliament, and how their attendance changed across sessions.">
+<title>MP Performance | Jagruk Voter</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dashboards.css">
+<script src="dashboards.js" defer></script>
+<link rel="canonical" href="https://abhishekmandlik.github.io/jagruk-voter/mp-performance.html">
+</head>
+<body data-dashboard="mp-performance">
+<header class="mast"><div class="wrap top"><a class="brand" href="./"><span aria-hidden="true">✓</span> Jagruk Voter</a><nav aria-label="Main"><a href="./#explore">Explore</a><a href="parties.html">Parties</a><a href="states.html">States</a><a href="map.html">Map</a><a href="mp-performance.html" aria-current="page">MPs</a><a href="development.html">Development</a><a href="participation.html">Turnout</a><a href="answers.html">Answers</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><p class="eyebrow">INDIA · LOK SABHA</p><h1>Lok Sabha activity and local work</h1><p class="intro">See who represents each constituency, what they did in Parliament, and how their attendance changed across sessions.</p></div></section>
+<section class="wrap results" aria-labelledby="record-title">
+<div class="dash-controls">
+<label>State or union territory<select id="dash-state" disabled></select></label>
+<label>Constituency<select id="dash-seat" disabled></select></label>
+</div>
+<p id="dash-status" class="hint" role="status">Loading records…</p>
+<h2 id="record-title">MP Performance</h2>
+<p class="hint" id="mp-note"></p>
+<div class="dash-metrics" id="metrics"></div>
+<h3>Attendance by session</h3><div id="mp-history" class="dash-history"></div>
+<h3>Committee memberships</h3><div id="mp-committees"></div>
+<h3>Constituency development</h3><div id="mp-development"></div>
+<p class="dash-links" id="record-links"></p>
+</section>
+<section class="wrap sources" id="sources"><h2>Data sources</h2><p>PRS reports debates, questions, private members’ bills and attendance. Ministers and some presiding officers are exempt from certain procedures, so those figures can be unavailable. Committee dates come from Digital Sansad. Constituency works may span multiple MPs.</p>
+<p class="dash-links"><a href="https://prsindia.org/mptrack">PRS MP Track</a><a href="https://prsindia.org/mptrack/methodology">PRS methodology</a><a href="https://sansad.in/ls/committee/committee-members">Digital Sansad committee roster</a><a href="https://sansad.in/ls/members">Digital Sansad sitting MPs</a></p></section>
+</main>
+<footer><div class="wrap top"><strong>Jagruk Voter</strong><small>Independent civic information · India</small></div></footer>
+</body></html>

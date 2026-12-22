@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFBSHK7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare India’s states and union territories by economic output, growth, literacy, reported crime and major infrastructure projects.">
+<title>State comparison | Jagruk Voter</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="states.css">
+<script src="states.js" defer></script>
+<link rel="canonical" href="https://abhishekmandlik.github.io/jagruk-voter/states.html">
+</head>
+<body>
+<header class="mast"><div class="wrap top">
+<a class="brand" href="./"><span aria-hidden="true">✓</span> Jagruk Voter</a>
+<nav aria-label="Main"><a href="./#explore">Explore</a><a href="parties.html">Parties</a><a href="states.html" aria-current="page">States</a><a href="map.html">Map</a><a href="mp-performance.html">MPs</a><a href="development.html">Development</a><a href="participation.html">Turnout</a><a href="answers.html">Answers</a></nav>
+</div></header>
+<main>
+<section class="hero state-hero"><div class="wrap">
+<p class="eyebrow">INDIA · 28 STATES AND 8 UNION TERRITORIES</p>
+<h1>Compare India’s states</h1>
+<p class="intro">See how state economies, literacy and reported crime compare. Explore changes over time and see which major infrastructure projects are underway.</p>
+</div></section>
+<section class="wrap results" aria-labelledby="rank-heading">
+<h2 id="rank-heading">State rankings</h2>
+<div class="state-controls">
+<label>Rank by<select id="rank-metric">
+<option value="gsdp">Economic output</option>
+<option value="growth">Annual real growth</option>
+<option value="gsdpPerPerson">Economic output per person</option>
+<option value="income">Income per person</option>
+<option value="literacy">Literacy</option>
+<option value="crimeTotal">Most recorded crimes</option>
+<option value="crimeRate">Highest recorded crime rate</option>
+<option value="lowCrime">Lowest recorded crime rate</option>
+<option value="corruption">Corruption cases registered</option>
+</select></label>
+<label>Economic year<select id="year">
+<option>2024-25</option><option>2025-26</option><option>2023-24</option><option>2022-23</option>
+</select></label>
+<label class="state-check"><input type="checkbox" id="include-ut"> Include union territories</label>
+</div>
+<div class="state-leader" id="leader" aria-live="polite"></div>
+<p class="hint" id="ranking-note">Loading state data…</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="State rankings">
+<table class="state-table"><thead><tr><th scope="col">Rank</th><th scope="col">State or territory</th><th scope="col" id="rank-value">Value</th><th scope="col">Relative value</th></tr></thead><tbody id="rank-rows"></tbody></table>
+</div>
+</section>
+<section class="wrap results state-profile" id="profile" aria-labelledby="profile-heading">
+<div class="title"><div><p class="eyebrow">STATE PROFILE</p><h2 id="profile-heading">Explore a state</h2></div><label>State or territory<select id="profile-select"></select></label></div>
+<div class="state-metrics" id="state-metrics"></div>
+<h3>Economic history</h3>
+<p class="hint">GSDP measures the size of the economy. Real growth is the year-over-year change after adjusting for inflation.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Economic history">
+<table class="state-table"><thead><tr><th scope="col">Financial year</th><th scope="col">GSDP</th><th scope="col">Real growth</th><th scope="col">Income per person</th></tr></thead><tbody id="economy-rows"></tbody></table>
+</div>
+<h3 class="state-section-title">Major infrastructure projects</h3>
+<p class="hint">Up to three of the largest matched ongoing central projects by original cost in the September 2026 report.</p>
+<div class="project-list" id="projects"></div>
+</section>
+<section class="wrap sources" id="sources" aria-labelledby="state-sources">
+<h2 id="state-sources">Sources and definitions</h2>
+<div class="source-grid">
+<article><h3>Economy</h3><p>GSDP is at current prices. Growth uses constant 2011–12 prices. Income per person is per-capita net state domestic product. The 2024–25 output-per-person estimate divides nominal GSDP by NCRB’s projected mid-2024 population. Quarterly state growth is unavailable in the comparable series used here.</p><a href="https://des.delhi.gov.in/sites/default/files/DES/generic_multiple_files/reportesdp2025-26.pdf#page=74">Delhi DES, tables 14–16</a><a href="https://www.rbi.org.in/scripts/PublicationsView.aspx?id=23470">RBI, supplementary GSDP</a><a href="https://www.rbi.org.in/scripts/PublicationsView.aspx?id=23471">RBI, supplementary real GSDP</a><a href="https://rbi.org.in/SCRIPTS/PublicationsView.aspx?id=23468">RBI, supplementary income</a></article>
+<article><h3>Crime and corruption</h3><p>Recorded cognisable offences include IPC, BNS and Special and Local Laws. Rates are per 1 lakh residents. Reporting, recording and enforcement influence the rankings. Corruption counts are registrations by anti-corruption agencies under the Prevention of Corruption Act. Election affidavit disclosures have a separate page.</p><a href="https://www.ncrb.gov.in/crime-in-india-year-wise.html?keyword=&amp;year=2024">NCRB, Crime in India 2024</a><a href="https://www.scribd.com/document/1042407249/CrimeinIndia2024-VolumeI">NCRB Volume I, Table 1A.3 (mirror)</a><a href="https://themapsdaily.com/posts/in-corruption-cases">Table 8C data via The Maps Daily (CC BY 4.0)</a><a href="parties.html">Election affidavit disclosures</a></article>
+<article><h3>Literacy and projects</h3><p>Literacy covers residents aged seven and older in July 2023–June 2024. Project cost and progress are snapshots from MoSPI’s report. The project list covers identified single-state or territory projects monitored by the Centre.</p><a href="https://sansad.in/getFile/loksabhaquestions/annex/185/AU4441_bSNrYF.pdf?source=pqals#page=2">PLFS literacy estimates</a><a href="https://paimana-proj.mospi.gov.in/ReportPage">MoSPI PAIMANA reports</a></article>
+</div></section>
+</main>
+<footer><div class="wrap top"><strong>Jagruk Voter</strong><small>Independent civic information · India</small></div></footer>
+</body>
+</html>

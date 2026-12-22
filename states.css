@@ -1,0 +1,21 @@
+.state-hero h1{max-width:900px}.state-hero .intro{max-width:650px}
+.state-controls{display:flex;gap:16px;align-items:end;flex-wrap:wrap;margin:22px 0}
+.state-controls label,.state-profile .title label{display:grid;gap:6px;font-size:.875rem;font-weight:650}
+.state-controls .state-check{display:flex;align-items:center;gap:8px;min-height:44px}
+.state-check input{accent-color:#174937;width:18px;height:18px}
+.state-leader{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--mint);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.state-leader:empty{display:none}
+.state-leader strong{font-size:1.2rem}
+.state-table{min-width:520px}
+.state-table th[scope=row]{min-width:0}
+.state-table meter{width:100%;min-width:75px;accent-color:#28694e}
+.state-table meter::-webkit-meter-optimum-value{background:#28694e}
+.state-profile{border-top:1px solid var(--line);scroll-margin-top:16px}
+.state-profile .title select{min-width:min(250px,78vw)}
+.state-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 28px}
+.state-section-title{margin-top:28px}
+.project-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.project-list article{border:1px solid var(--line);background:white;border-radius:10px;padding:16px}
+.project-list h4{margin:0 0 10px;line-height:1.4;overflow-wrap:anywhere}
+.project-list a{display:inline-block;margin-top:5px}
+@media(max-width:650px){.state-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.project-list{grid-template-columns:1fr}}

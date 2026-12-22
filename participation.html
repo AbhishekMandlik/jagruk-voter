@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFBSHK7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the electorate, votes cast and turnout in the 2024 Lok Sabha election. Compare constituencies with their 2019 turnout where boundaries can be matched.">
+<title>Voter Participation | Jagruk Voter</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dashboards.css">
+<script src="dashboards.js" defer></script>
+<link rel="canonical" href="https://abhishekmandlik.github.io/jagruk-voter/participation.html">
+</head>
+<body data-dashboard="participation">
+<header class="mast"><div class="wrap top"><a class="brand" href="./"><span aria-hidden="true">✓</span> Jagruk Voter</a><nav aria-label="Main"><a href="./#explore">Explore</a><a href="parties.html">Parties</a><a href="states.html">States</a><a href="map.html">Map</a><a href="mp-performance.html">MPs</a><a href="development.html">Development</a><a href="participation.html" aria-current="page">Turnout</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><p class="eyebrow">INDIA · LOK SABHA</p><h1>Who turned out to vote?</h1><p class="intro">Explore the electorate, votes cast and turnout in the 2024 Lok Sabha election. Compare constituencies with their 2019 turnout where boundaries can be matched.</p></div></section>
+<section class="wrap results" aria-labelledby="record-title">
+<div class="dash-controls">
+<label>State or union territory<select id="dash-state" disabled></select></label>
+<label>Constituency<select id="dash-seat" disabled></select></label>
+</div>
+<p id="dash-status" class="hint" role="status">Loading records…</p>
+<h2 id="record-title">Voter Participation</h2>
+<div class="dash-metrics" id="metrics"></div>
+<h3>Turnout over time</h3><div id="turnout-history" class="dash-history"></div>
+<h3>Turnout rankings</h3>
+<div class="dash-controls project-controls">
+<label>Rank constituencies<select id="turnout-sort"><option value="low">Lowest turnout first</option><option value="high">Highest turnout first</option></select></label>
+<label class="dash-inline"><input id="low-turnout" type="checkbox"> Below 60% turnout</label>
+</div>
+<p id="turnout-count" class="hint" role="status"></p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Turnout rankings"><table class="dash-table"><thead><tr><th>Constituency</th><th>Registered electors</th><th>2024 turnout</th><th>2019 turnout</th><th>NOTA votes</th></tr></thead><tbody id="turnout-rows"></tbody></table></div>
+<button class="dash-button" type="button" id="more-turnout" hidden>Show more constituencies</button>
+</section>
+<section class="wrap sources" id="sources"><h2>Data sources</h2><p>Overall turnout includes postal ballots. Male and female turnout rates and vote counts use EVM votes, as reported by ECI. Surat was uncontested. The all-India registered electorate includes Surat, while the ECI turnout rate covers constituencies that went to a poll. Historical comparisons omit Assam, Jammu and Kashmir, and Ladakh because of boundary changes, plus unmatched constituencies.</p>
+<p class="dash-links"><a href="https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/13-PC-Wise-Voters-Turn-Out.pdf">2024 ECI turnout report</a><a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/apr/doc2024430334101.pdf#page=15">2019 ECI turnout tables</a><a href="https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/2A-Constituency-Data-Summery-Report-For-pc-Surat.pdf">Surat electorate</a></p></section>
+</main>
+<footer><div class="wrap top"><strong>Jagruk Voter</strong><small>Independent civic information · India</small></div></footer>
+</body></html>

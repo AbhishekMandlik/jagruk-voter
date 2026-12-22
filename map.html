@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TFBSHK7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore all 543 Lok Sabha constituencies, 2024 election winners, voter turnout and current representation.">
+<title>India election map | Jagruk Voter</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="map.css">
+<script src="map.js" defer></script>
+<link rel="canonical" href="https://abhishekmandlik.github.io/jagruk-voter/map.html">
+</head>
+<body>
+<header class="mast"><div class="wrap top">
+<a class="brand" href="./"><span aria-hidden="true">✓</span> Jagruk Voter</a>
+<nav aria-label="Main"><a href="./#explore">Explore</a><a href="parties.html">Parties</a><a href="states.html">States</a><a href="map.html" aria-current="page">Map</a><a href="mp-performance.html">MPs</a><a href="development.html">Development</a><a href="participation.html">Turnout</a><a href="answers.html">Answers</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">INDIA · LOK SABHA 2024</p>
+<h1>India election map</h1>
+<p class="intro">Explore 543 constituencies. See which party won each seat, how close the race was and who represents it in Parliament.</p>
+</div></section>
+<section class="wrap results" aria-labelledby="map-heading">
+<h2 id="map-heading">Explore the constituencies</h2>
+<div class="map-filters">
+<label>State or union territory<select id="map-state" disabled><option value="">All India</option></select></label>
+<label>Winning party<select id="map-party" disabled><option value="">All parties</option></select></label>
+<label>Winning margin<select id="map-margin" disabled>
+<option value="">Any margin</option><option value="0:10000">Under 10,000 votes</option>
+<option value="10000:50000">10,000–49,999 votes</option>
+<option value="50000:100000">50,000–99,999 votes</option>
+<option value="100000:">100,000 votes or more</option>
+</select></label>
+<label>Voter turnout<select id="map-turnout" disabled>
+<option value="">Any turnout</option><option value="0:50">Under 50%</option>
+<option value="50:60">50% to under 60%</option><option value="60:70">60% to under 70%</option>
+<option value="70:80">70% to under 80%</option><option value="80:">80% or more</option>
+</select></label>
+<button type="button" id="map-clear" class="map-button" disabled>Clear filters</button>
+</div>
+<p id="map-count" class="hint" role="status">Loading the map…</p>
+<div class="map-layout">
+<div class="map-panel">
+<svg id="election-map" viewBox="0 0 760 840" role="group" aria-labelledby="map-label"><title id="map-label">Lok Sabha constituency boundaries coloured by 2024 winning party</title></svg>
+<div id="map-legend" class="map-legend" aria-label="Winning parties"></div>
+</div>
+<aside class="map-details" aria-labelledby="seat-heading">
+<label>Constituency<select id="map-seat" disabled><option value="">Choose a constituency</option></select></label>
+<div id="map-detail" aria-live="polite">
+<h3 id="seat-heading">Select a seat</h3>
+<p class="hint">Click the map or choose a constituency above.</p>
+</div>
+</aside>
+</div>
+</section>
+<section class="wrap sources" id="sources" aria-labelledby="map-sources"><h2 id="map-sources">Map sources</h2>
+<div class="source-grid">
+<article><h3>2024 election results</h3><p>Colours, margins and turnout describe the 2024 general election. Margin is the difference in votes between the winner and runner-up. Surat was elected unopposed.</p><a href="https://www.eci.gov.in/general-election-to-loksabha-2024-statistical-reports">Election Commission results and reports</a><a href="https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/13-PC-Wise-Voters-Turn-Out.pdf">ECI constituency turnout report</a></article>
+<article><h3>Sitting MPs</h3><p>The profile shows the sitting member in the dated Digital Sansad roster snapshot. The winner and winning party shown on the map can differ from current representation.</p><a href="https://sansad.in/ls/members">Digital Sansad Lok Sabha roster</a></article>
+<article><h3>Constituency boundaries</h3><p>Boundaries are simplified for browsing the election. Areas shown by the source outside any constituency are shaded separately.</p><a href="https://github.com/shijithpk/2024_maps_supplement">Shijith P. K. and DataMeet boundary sources</a></article>
+</div></section>
+</main>
+<footer><div class="wrap top"><strong>Jagruk Voter</strong><small>Independent civic information · India</small></div></footer>
+</body>
+</html>
