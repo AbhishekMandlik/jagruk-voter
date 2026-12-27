@@ -74,7 +74,7 @@ async function start() {
     states.get(entry.state).push(entry);
   }
 
-  function render() {
+  function render(updateUrl = true) {
     const result = states.get(state.value).find((entry) => entry.name === seat.value);
     const [winner, runnerUp] = result.candidates;
     const source = disclosures[result.state]?.[result.name];
@@ -106,19 +106,21 @@ async function start() {
       ' · ', link('Current MP roster', 'https://sansad.in/ls/members'),
       ' · ', link(profile ? 'Winner’s parliamentary record' : 'Find parliamentary activity', profile || 'https://prsindia.org/mptrack'),
       ' · ', link('MPLADS project records', 'https://mplads.gov.in/'));
-    const query = new URLSearchParams({ state: state.value, seat: seat.value });
-    history.replaceState(null, '', '?' + query + location.hash);
+    if (updateUrl) {
+      const query = new URLSearchParams({ state: state.value, seat: seat.value });
+      history.replaceState(null, '', '?' + query + location.hash);
+    }
   }
 
-  function loadSeats(preferred) {
+  function loadSeats(preferred, updateUrl = true) {
     selectOptions(seat, states.get(state.value).map((entry) => entry.name), preferred);
-    render();
+    render(updateUrl);
   }
 
   selectOptions(state, [...states.keys()], params.get('state') ?? 'Uttar Pradesh');
-  loadSeats(params.get('seat') ?? 'Varanasi');
+  loadSeats(params.get('seat') ?? 'Varanasi', params.has('state') || params.has('seat'));
   state.addEventListener('change', () => loadSeats());
-  seat.addEventListener('change', render);
+  seat.addEventListener('change', () => render());
 }
 
 start().catch(() => {
