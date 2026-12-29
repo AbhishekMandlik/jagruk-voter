@@ -9,13 +9,15 @@
 <meta property="og:url" content="https://abhishekmandlik.github.io/jagruk-voter/election-news.html">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="election-layout.css?v=20261229">
-<script src="election-news.js" defer></script>
+<script src="election-news.js?v=state-share" defer></script>
 <meta name="theme-color" content="#123a2d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="brand.css?v=1">
+<link rel="stylesheet" href="brand.css?v=2">
+<script src="share-page.js" defer></script>
 </head><body class="civic-page">
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="mast"><div class="wrap top"><a class="brand" href="./"><img src="favicon.svg" width="34" height="34" alt=""><strong>Jagruk Voter</strong></a><nav aria-label="Main"><a href="election-news.html" aria-current="page">Election news</a><a href="mla-analysis.html">Assembly explorer</a><a href="uttar-pradesh-assembly.html">UP election guide</a></nav></div></header>
-<main><header class="election-hero"><div class="wrap"><h1>India Election Briefing</h1><p>Follow the developments shaping the 2027 Assembly elections, from voter-roll checks to candidate announcements.</p></div></header>
+<main id="main-content" tabindex="-1"><header class="election-hero"><div class="wrap"><h1>India Election Briefing</h1><p>Follow the developments shaping the 2027 Assembly elections, from voter-roll checks to candidate announcements.</p></div></header>
 <div class="wrap"><section class="mla-section" id="election-news" aria-labelledby="news-title">
   <div class="election-section-header">
     <div><h2 id="news-title">Latest election news</h2><p class="hint">Selected coverage updated <time datetime="2026-12-29">29 December 2026</time></p></div>
@@ -23,7 +25,11 @@
       <select id="election-news-state"><option value="">All covered states</option><option>Uttar Pradesh</option><option>Goa</option><option>Punjab</option><option>Uttarakhand</option><option>Manipur</option></select>
     </label>
   </div>
-  <div class="election-news-grid">
+  <div class="page-share" data-share-page data-share-params="state" data-seat-target="election-news" hidden>
+<button type="button" data-copy>Copy link</button><button type="button" data-share hidden>Share</button>
+<span role="status"></span><input type="text" aria-label="Link to share" readonly hidden>
+</div>
+<div class="election-news-grid">
   <article class="election-story" data-news-state="Uttar Pradesh">
     <p class="election-meta">Uttar Pradesh <span aria-hidden="true">·</span> <time datetime="2026-12-29">29 Dec 2026</time></p>
     <h3><a href="https://indianexpress.com/article/cities/lucknow/utar-pardesh-voter-list-scrutiny-chief-electoral-officer-navdeep-rinwa-order-11024820/">UP orders voter-roll checks in 30 border districts</a></h3>
@@ -58,5 +64,5 @@
   </div>
   <p class="election-action"><a href="https://www.eci.gov.in/issue-details-page/press-releases">Check official election notices</a> <a href="https://voters.eci.gov.in/">Check your voter registration</a></p>
 </section></div></main>
-<footer class="guide-footer"><div class="wrap">Jagruk Voter · Independent civic information</div></footer>
+<footer class="guide-footer"><div class="wrap">Jagruk Voter · Independent civic information</div><div class="wrap footer-sources"><a href="voter-help.html">Voter help and data sources</a> · <a href="voter-help.html#corrections">Report a correction</a></div></footer>
 </body></html>

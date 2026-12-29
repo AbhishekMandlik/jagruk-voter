@@ -16,7 +16,7 @@
 <link rel="canonical" href="https://abhishekmandlik.github.io/jagruk-voter/">
 <meta name="theme-color" content="#123a2d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="brand.css?v=1">
+<link rel="stylesheet" href="brand.css?v=2">
 <style>
 .home-highlights {
   display: grid;
@@ -61,11 +61,13 @@
   .home-highlights, .home-highlight ul { grid-template-columns: minmax(0, 1fr); }
 }
 </style>
+<script src="share-page.js" defer></script>
 </head>
 <body>
-<header class="mast"><div class="wrap top"><a class="brand" href="./"><img src="favicon.svg" width="34" height="34" alt=""><strong>Jagruk Voter</strong></a><nav aria-label="Main"><a href="#explore">Explore</a><a href="election-news.html">Election news</a><a href="uttar-pradesh-assembly.html">UP Assembly</a><a href="#constituency-guides">Guides</a><a href="parties.html">Party comparison</a><a href="states.html">States</a><a href="map.html">Map</a><a href="mp-performance.html">MPs</a><a href="mla-analysis.html">MLAs</a><a href="development.html">Development</a><a href="participation.html">Turnout</a><a href="answers.html">Answers</a></nav></div></header>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="mast"><div class="wrap top"><a class="brand" href="./"><img src="favicon.svg" width="34" height="34" alt=""><strong>Jagruk Voter</strong></a><nav aria-label="Main"><a href="#explore">Explore</a><a href="election-news.html">Election news</a><a href="uttar-pradesh-assembly.html">UP Assembly</a><a href="#constituency-guides">Guides</a><a href="parties.html">Party comparison</a><a href="states.html">States</a><a href="map.html">Map</a><a href="mp-performance.html">MPs</a><a href="mla-analysis.html">MLAs</a><a href="development.html">Development</a><a href="participation.html">Turnout</a><a href="answers.html">Answers</a><a href="voter-help.html">Voter help</a></nav></div></header>
 <aside class="site-disclaimer" aria-label="Website disclaimer"><p class="wrap"><strong>Disclaimer:</strong> Jagruk Voter is an independent, non-partisan personal project created out of curiosity and for educational and informational purposes. <strong>This website is not actively maintained</strong> and may contain outdated, incomplete or inaccurate information. Please verify data against official sources. Criminal case disclosures do not imply guilt or conviction. This website is not affiliated with any government institution, election authority or political party and does not endorse any candidate or party.</p></aside>
-<main>
+<main id="main-content" tabindex="-1">
 <section class="hero"><div class="wrap">
 <p class="eyebrow">INDIA · LOK SABHA 2024</p>
 <h1>Find your Lok Sabha MP and constituency results</h1>
@@ -75,6 +77,7 @@
 <label>Constituency<select id="seat"></select></label>
 </form>
 </div></section>
+<section class="wrap voter-quick-links" aria-label="Official voter services"><strong>Official voter services</strong><div><a href="https://electoralsearch.eci.gov.in/">Check voter registration</a><a href="https://voters.eci.gov.in/">Register or update details</a></div></section>
 <div class="wrap home-highlights">
 <section class="home-highlight" aria-labelledby="election-briefing-title"><h2 id="election-briefing-title"><a href="election-news.html">India Election Briefing</a></h2><p class="hint">Read the latest Assembly election news and find official voter information.</p></section>
 <section class="home-highlight" aria-labelledby="up-assembly-title"><h2 id="up-assembly-title"><a href="uttar-pradesh-assembly.html">Uttar Pradesh Assembly Election 2027</a></h2><p>Find your MLA and compare the 2022 results in Varanasi South and Gorakhpur Urban.</p></section>
@@ -83,7 +86,11 @@
 
 <section class="wrap sources" aria-labelledby="updates-title"><h2 id="updates-title">What’s new</h2><article><h3><a href="varanasi.html">Varanasi’s winning margin narrowed in 2024</a></h3><p class="hint">Narendra Modi won by 1,52,513 votes in 2024, down from 4,79,505 in 2019. The constituency guide compares turnout and links to candidate affidavits and local works.</p><p class="hint"><a href="https://www.adrindia.org/sites/default/files/Analysis_of_Vote_Share_Margin_Of_Victory_Lok_Sabha__2019.pdf#page=27">2019 results</a> · <a href="https://www.eci.gov.in/general-election-to-loksabha-2024-statistical-reports">2024 ECI reports</a></p></article></section>
 <section class="wrap results" aria-labelledby="seat-title">
-<div class="title"><div><p class="eyebrow" id="location"></p><h2 id="seat-title">Loading results…</h2></div><p class="edition">2024 general election</p></div>
+<div class="title"><div><p class="eyebrow" id="location"></p><h2 id="seat-title">Loading results…</h2>
+<div class="page-share" data-share-page data-share-params="state seat" data-seat-target="seat-title" hidden>
+<button type="button" data-copy>Copy link</button><button type="button" data-share hidden>Share</button>
+<span role="status"></span><input type="text" aria-label="Link to share" readonly hidden>
+</div></div><p class="edition">2024 general election</p></div>
 <div id="summary" class="summary"></div>
 <p class="hint" id="work-links"></p>
 <h3>All candidates</h3>
@@ -101,6 +108,6 @@
 </div>
 </section>
 </main>
-<footer><div class="wrap top"><strong>Jagruk Voter</strong><small>Independent civic information · India</small></div></footer>
+<footer><div class="wrap top"><strong>Jagruk Voter</strong><small>Independent civic information · India</small></div><div class="wrap footer-sources"><a href="voter-help.html">Voter help and data sources</a> · <a href="voter-help.html#corrections">Report a correction</a></div></footer>
 </body>
 </html>

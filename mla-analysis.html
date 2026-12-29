@@ -11,11 +11,13 @@
 <script src="mla-explorer.js?v=layout-20261229" defer></script>
 <meta name="theme-color" content="#123a2d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="brand.css?v=1">
+<link rel="stylesheet" href="brand.css?v=2">
+<script src="share-page.js" defer></script>
 </head>
 <body class="civic-page">
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="mast"><div class="wrap top"><a class="brand" href="./"><img src="favicon.svg" width="34" height="34" alt=""><strong>Jagruk Voter</strong></a><nav aria-label="Main"><a href="uttar-pradesh-assembly.html">UP Assembly</a><a href="mp-performance.html">MP performance</a><a href="states.html">State comparison</a></nav></div></header>
-<main class="wrap mla-page">
+<main id="main-content" tabindex="-1" class="wrap mla-page">
 <h1>Assembly constituency explorer</h1>
 <p class="mla-lead">Find past election results for your Vidhan Sabha constituency. Compare votes, turnout and candidate disclosures where available.</p>
 <nav class="mla-jump" aria-label="On this page"><a href="election-news.html">Election news</a><a href="#explore-assembly">Constituency lookup</a><a href="#states">Declared cases by state</a></nav>
@@ -30,6 +32,10 @@
 <p id="mla-status" role="status">Loading Assembly election results…</p>
 <noscript><p>Enable JavaScript to use the selector. The state comparison and Uttar Pradesh profiles are available below.</p></noscript>
 <div id="mla-insight" aria-live="polite" hidden></div>
+<div class="page-share" data-share-page data-share-params="state seat" data-seat-target="explore-assembly" hidden>
+<button type="button" data-copy>Copy link</button><button type="button" data-share hidden>Share</button>
+<span role="status"></span><input type="text" aria-label="Link to share" readonly hidden>
+</div>
 <details><summary>About the historical results and sources</summary><p>Results describe the general election shown. Assembly membership can change after elections.</p>
 <p><a href="https://www.eci.gov.in/statistical-reports/">ECI statistical reports</a> · <a href="https://github.com/in-rolls/eci_results">ECI results compilation, November 2023–May 2026</a> · <a href="https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-tcpd/">TCPD Indian Elections Data v2.0 and codebook</a></p>
 <p class="hint">Historical data: Ananay Agarwal et al., Trivedi Centre for Political Data, Ashoka University (2021), <em>All_States_AE.csv.gz</em>, June 2023 edition, accessed 29 December 2026.</p></details>
@@ -75,5 +81,5 @@
 <p>Affidavit counts reflect what candidates declared at nomination. A disclosure does not establish guilt, and the filing cannot confirm whether a case is pending today. Separate corruption-case counts are unavailable in this comparison. Use the affidavit’s case number, court and cited law to check a specific case.</p>
 <p><a href="https://affidavit.eci.gov.in/">ECI affidavit portal</a> · <a href="https://services.ecourts.gov.in/ecourtindia_v6/">eCourts case status</a></p>
 </section>
-</main><footer class="guide-footer"><div class="wrap">Jagruk Voter · Independent civic information</div></footer>
+</main><footer class="guide-footer"><div class="wrap">Jagruk Voter · Independent civic information</div><div class="wrap footer-sources"><a href="voter-help.html">Voter help and data sources</a> · <a href="voter-help.html#corrections">Report a correction</a></div></footer>
 </body></html>
