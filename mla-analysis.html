@@ -3,100 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>India Assembly Election News and Constituency Results | Jagruk Voter</title>
-<meta name="description" content="Read current India Assembly election updates with linked sources, then look up past election results and MLA disclosures by constituency.">
+<title>Assembly Constituency Results and MLA Analysis | Jagruk Voter</title>
+<meta name="description" content="Find past Assembly election results by constituency across India, and compare MLA asset and criminal disclosures where verified.">
 <link rel="canonical" href="https://abhishekmandlik.github.io/jagruk-voter/mla-analysis.html">
 <link rel="stylesheet" href="style.css">
-<style>
-.mla-page { padding-block: clamp(1.5rem, 5vw, 3.75rem); line-height: 1.55; }
-.mla-page h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.04; margin: 0 0 .7rem; }
-.mla-page h2 { font-size: clamp(1.55rem, 4vw, 2.4rem); margin: 0; }
-.mla-page h3 { line-height: 1.25; }
-.mla-page [hidden] { display: none !important; }
-.mla-lead { color: var(--muted); max-width: 65ch; }
-.mla-jump { margin-top: 1.25rem; gap: .6rem 1rem; }
-.mla-section { margin-block: clamp(1.75rem, 5vw, 3.75rem); scroll-margin-top: 1rem; }
-.election-section-header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
-.election-section-header .hint { margin-bottom: 0; }
-.election-filter { display: grid; gap: .3rem; font-size: .875rem; font-weight: 700; }
-.election-news-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
-.election-story, .mla-picker { background: white; border: 1px solid var(--line); border-radius: 12px; padding: clamp(1rem, 3vw, 1.45rem); }
-.election-story h3 { margin-block: .45rem .55rem; font-size: 1.2rem; }
-.election-story .election-meta, .election-publisher { font-size: .875rem; color: var(--muted); }
-.election-meta { font-weight: 700; }
-.election-publisher { margin-top: .75rem; }
-.election-action { display: flex; flex-wrap: wrap; gap: .4rem 1.15rem; margin-top: 1rem; }
-.mla-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-block: 1rem .65rem; }
-.mla-controls label { display: grid; gap: .35rem; font-size: .9rem; font-weight: 700; min-width: 0; }
-.mla-picker > p { margin-top: .55rem; }
-.mla-picker details { margin-top: 1rem; }
-.mla-page details > summary { cursor: pointer; color: var(--green); font-weight: 700; }
-#mla-insight { margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--line); }
-#mla-insight > * + *, .mla-page article.mla-section > * + * { margin-top: .65rem; }
-#mla-insight details > * + * { margin-top: .6rem; }
-.mla-table { overflow: auto; max-width: 100%; border: 1px solid var(--line); border-radius: 8px; }
-.mla-table table { width: 100%; min-width: 35rem; }
-.mla-table th, .mla-table td { padding: .65rem .75rem; vertical-align: top; white-space: normal; }
-.mla-table th[scope="row"] { background: #fff; font-weight: 650; }
-#mla-insight > .mla-table table { min-width: 0; table-layout: fixed; }
-#mla-insight > .mla-table th:first-child { width: 42%; overflow-wrap: anywhere; }
-.mla-page #states > p, .mla-page #case-status > p { margin-block: .65rem; }
-.mla-footer { padding-block: 1.1rem; }
-@media(max-width: 650px) {
-  .election-news-grid, .mla-controls { grid-template-columns: 1fr; }
-  .election-filter { width: 100%; }
-  #mla-insight > .mla-table th, #mla-insight > .mla-table td { padding: .45rem .35rem; font-size: .82rem; }
-}
-</style>
-<script src="mla-explorer.js?v=news-20261229" defer></script>
+<link rel="stylesheet" href="election-layout.css?v=20261229">
+<script src="mla-explorer.js?v=layout-20261229" defer></script>
 </head>
-<body>
+<body class="civic-page">
 <header class="mast"><div class="wrap top"><a class="brand" href="./">Jagruk Voter</a><nav aria-label="Main"><a href="uttar-pradesh-assembly.html">UP Assembly</a><a href="mp-performance.html">MP performance</a><a href="states.html">State comparison</a></nav></div></header>
 <main class="wrap mla-page">
-<h1>India Assembly elections</h1>
-<p class="mla-lead">Follow current election developments and look up past results for your Vidhan Sabha constituency.</p>
-<nav class="mla-jump" aria-label="On this page"><a href="#election-news">Election news</a><a href="#explore-assembly">Constituency lookup</a><a href="#states">Declared cases by state</a></nav>
-<section class="mla-section" id="election-news" aria-labelledby="news-title">
-  <div class="election-section-header">
-    <div><h2 id="news-title">Latest election news</h2><p class="hint">Selected coverage updated <time datetime="2026-12-29">29 December 2026</time></p></div>
-    <label class="election-filter" id="election-filter" hidden>Filter news by state
-      <select id="election-news-state"><option value="">All covered states</option><option>Uttar Pradesh</option><option>Goa</option><option>Punjab</option><option>Uttarakhand</option><option>Manipur</option></select>
-    </label>
-  </div>
-  <div class="election-news-grid">
-  <article class="election-story" data-news-state="Uttar Pradesh">
-    <p class="election-meta">Uttar Pradesh <span aria-hidden="true">·</span> <time datetime="2026-12-29">29 Dec 2026</time></p>
-    <h3><a href="https://indianexpress.com/article/cities/lucknow/utar-pardesh-voter-list-scrutiny-chief-electoral-officer-navdeep-rinwa-order-11024820/">UP orders voter-roll checks in 30 border districts</a></h3>
-    <p>The state’s chief electoral officer ordered checks for possible duplicate registrations and sought help from election officials in neighbouring states.</p>
-    <p class="election-publisher">The Indian Express</p>
-  </article>
-  <article class="election-story" data-news-state="Goa">
-    <p class="election-meta">Goa <span aria-hidden="true">·</span> <time datetime="2026-12-28">28 Dec 2026</time></p>
-    <h3><a href="https://indianexpress.com/article/india/congress-finalises-tie-up-with-two-regional-parties-as-shivakumar-flies-down-to-goa-11023303/">Congress announces a Goa alliance</a></h3>
-    <p>Congress, the Goa Forward Party and the Revolutionary Goans Party agreed to work together. The parties did not disclose a seat-sharing agreement in the report.</p>
-    <p class="election-publisher">The Indian Express</p>
-  </article>
-  <article class="election-story" data-news-state="Punjab">
-    <p class="election-meta">Punjab <span aria-hidden="true">·</span> <time datetime="2026-12-25">25 Dec 2026</time></p>
-    <h3><a href="https://www.indiatoday.in/elections/assembly/story/congresss-1st-list-of-51-candidates-for-punjab-polls-sukhpal-khaira-sonu-soods-sister-malvika-in-fray-3068893-2026-12-25">Congress names its first 51 Punjab nominees</a></h3>
-    <p>The party released its first list for the 117-seat Assembly before the Election Commission announced a polling schedule.</p>
-    <p class="election-publisher">India Today</p>
-  </article>
-  <article class="election-story" data-news-state="Uttarakhand">
-    <p class="election-meta">Uttarakhand <span aria-hidden="true">·</span> <time datetime="2026-12-16">16 Dec 2026</time></p>
-    <h3><a href="https://www.eci.gov.in/issue-details-page/press-releases">Election Commission reviews Uttarakhand preparations</a></h3>
-    <p>The commission published an update on its review of preparations for the forthcoming Uttarakhand Assembly election.</p>
-    <p class="election-publisher">Election Commission of India</p>
-  </article>
-  <article class="election-story" data-news-state="Manipur">
-    <p class="election-meta">Manipur <span aria-hidden="true">·</span> <time datetime="2026-12-10">10 Dec 2026</time></p>
-    <h3><a href="https://www.eci.gov.in/eci/public/api/document?id=17575#page=1">Election Commission begins its Manipur review</a></h3>
-    <p>The commission met political parties and district officials in Imphal as part of preparations for the 2027 Assembly elections.</p>
-    <p class="election-publisher">Election Commission of India</p>
-  </article>
-  </div>
-  <p class="election-action"><a href="https://www.eci.gov.in/issue-details-page/press-releases">Check official election notices</a> <a href="https://voters.eci.gov.in/">Check your voter registration</a></p>
-</section>
+<h1>Assembly constituency explorer</h1>
+<p class="mla-lead">Find past election results for your Vidhan Sabha constituency. Compare votes, turnout and candidate disclosures where available.</p>
+<nav class="mla-jump" aria-label="On this page"><a href="election-news.html">Election news</a><a href="#explore-assembly">Constituency lookup</a><a href="#states">Declared cases by state</a></nav>
+
 <section class="mla-section mla-picker" id="explore-assembly" aria-labelledby="explore-heading">
 <h2 id="explore-heading">Past results by constituency</h2>
 <p>Select a state or union territory, then choose an Assembly constituency. The explorer covers all 28 states and the three union territories with legislatures.</p>
@@ -152,5 +72,5 @@
 <p>Affidavit counts reflect what candidates declared at nomination. A disclosure does not establish guilt, and the filing cannot confirm whether a case is pending today. Separate corruption-case counts are unavailable in this comparison. Use the affidavit’s case number, court and cited law to check a specific case.</p>
 <p><a href="https://affidavit.eci.gov.in/">ECI affidavit portal</a> · <a href="https://services.ecourts.gov.in/ecourtindia_v6/">eCourts case status</a></p>
 </section>
-</main><footer class="mla-footer"><div class="wrap">Jagruk Voter · Independent civic information</div></footer>
+</main><footer class="guide-footer"><div class="wrap">Jagruk Voter · Independent civic information</div></footer>
 </body></html>
