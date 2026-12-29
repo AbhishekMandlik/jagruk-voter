@@ -7,7 +7,8 @@
 <meta name="description" content="Compare state Assembly election disclosures and explore MLA records, 2022 vote totals, candidate assets and local projects for Varanasi South and Gorakhpur Urban.">
 <link rel="canonical" href="https://abhishekmandlik.github.io/jagruk-voter/mla-analysis.html">
 <link rel="stylesheet" href="style.css">
-<style>.mla-table{overflow-x:auto}.mla-table table{width:100%;min-width:42rem}.mla-table th,.mla-table td{text-align:left;padding:.65rem}.mla-section{margin-block:2rem}.mla-section h2,.mla-section h3{margin-bottom:.65rem}</style>
+<style>.mla-table{overflow-x:auto}.mla-table table{width:100%;min-width:42rem}.mla-table th,.mla-table td{text-align:left;padding:.65rem}.mla-section{margin-block:2rem}.mla-section h2,.mla-section h3{margin-bottom:.65rem}.mla-controls{display:flex;flex-wrap:wrap;gap:1rem}.mla-controls label{flex:1 1 15rem;min-width:0}.mla-controls select{display:block;width:100%;margin-top:.35rem}.mla-table[tabindex]{max-width:100%}</style>
+<script src="mla-explorer.js" defer></script>
 </head>
 <body>
 <header class="mast"><div class="wrap top"><a class="brand" href="./">Jagruk Voter</a><nav aria-label="Main"><a href="uttar-pradesh-assembly.html">UP Assembly</a><a href="mp-performance.html">MP performance</a><a href="states.html">State comparison</a></nav></div></header>
@@ -15,14 +16,28 @@
 <h1>MLA analysis by state</h1>
 <p>Compare what Assembly election winners declared at nomination. Explore seat results, candidate disclosures and documented regional developments where detailed coverage is available.</p>
 <nav aria-label="On this page"><a href="#states">State comparison</a> · <a href="#uttar-pradesh">Uttar Pradesh seat profiles</a> · <a href="#case-status">Verify case status</a></nav>
+<section class="mla-section" id="explore-assembly" aria-labelledby="explore-heading">
+<h2 id="explore-heading">Find an Assembly constituency</h2>
+<p>Select a state or union territory, then choose an Assembly constituency. The explorer covers all 28 states and the three union territories with legislatures.</p>
+<div class="mla-controls">
+<label for="mla-state">State or union territory <select id="mla-state" disabled></select></label>
+<label for="mla-seat">Assembly constituency <select id="mla-seat" disabled><option>Select a constituency</option></select></label>
+</div>
+<p id="mla-status" role="status">Loading Assembly election results…</p>
+<noscript><p>Enable JavaScript to use the selector. The state comparison and Uttar Pradesh profiles are available below.</p></noscript>
+<div id="mla-insight" aria-live="polite" hidden></div>
+<p>Results describe the general election shown and may differ from the current Assembly after by-elections or changes in membership.</p>
+<p><a href="https://www.eci.gov.in/statistical-reports/">ECI statistical reports</a> · <a href="https://github.com/in-rolls/eci_results">ECI results compilation, November 2023–May 2026</a> · <a href="https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-tcpd/">TCPD Indian Elections Data v2.0 and codebook</a></p>
+<p class="hint">Historical data: Ananay Agarwal et al., Trivedi Centre for Political Data, Ashoka University (2021), <em>All_States_AE.csv.gz</em>, June 2023 edition, accessed 29 December 2026.</p>
+</section>
 <section class="mla-section" id="states" aria-labelledby="states-heading">
 <h2 id="states-heading">Declared cases among Assembly election winners</h2>
 <p>Each row covers a different election year. Figures count winning candidates with declarations. Serious cases are a subset defined by ADR.</p>
 <div class="mla-table" tabindex="0" role="region" aria-label="State election disclosure comparison"><table>
 <thead><tr><th scope="col">State and election</th><th scope="col">Winners analysed</th><th scope="col">Declared criminal cases</th><th scope="col">Declared serious criminal cases</th><th scope="col">Source</th></tr></thead>
-<tbody><tr><th scope="row"><a href="#uttar-pradesh">Uttar Pradesh 2022</a></th><td>403</td><td>205 (51%)</td><td>158 (39%)</td><td><a href="https://www.adrindia.org/sites/default/files/Uttar_Pradesh_Assembly_Election_2022_Analysis_of_Criminal_Background_Financial_Education_Gender_and_other_details_of_Winning_Candidates_English.pdf#page=4">ADR Uttar Pradesh report</a></td></tr>
-<tr><th scope="row">Maharashtra 2024</th><td>286 of 288</td><td>187 (65%)</td><td>118 (41%)</td><td><a href="https://adrindia.org/sites/default/files/Maharashtra_Assembly_Elections_2024_Winning_Candidates_Report_FinalVer_Hindi.pdf#page=6">ADR Maharashtra report</a></td></tr>
-<tr><th scope="row">Bihar 2025</th><td>243</td><td>130 (53%)</td><td>102 (42%)</td><td><a href="https://adrindia.org/sites/default/files/Winners_Report_Bihar_2025_English.pdf#page=4">ADR Bihar report</a></td></tr></tbody></table></div>
+<tbody><tr id="state-uttar-pradesh"><th scope="row"><a href="#uttar-pradesh">Uttar Pradesh 2022</a></th><td>403</td><td>205 (51%)</td><td>158 (39%)</td><td><a href="https://www.adrindia.org/sites/default/files/Uttar_Pradesh_Assembly_Election_2022_Analysis_of_Criminal_Background_Financial_Education_Gender_and_other_details_of_Winning_Candidates_English.pdf#page=4">ADR Uttar Pradesh report</a></td></tr>
+<tr id="state-maharashtra"><th scope="row">Maharashtra 2024</th><td>286 of 288</td><td>187 (65%)</td><td>118 (41%)</td><td><a href="https://adrindia.org/sites/default/files/Maharashtra_Assembly_Elections_2024_Winning_Candidates_Report_FinalVer_Hindi.pdf#page=6">ADR Maharashtra report</a></td></tr>
+<tr id="state-bihar"><th scope="row">Bihar 2025</th><td>243</td><td>130 (53%)</td><td>102 (42%)</td><td><a href="https://adrindia.org/sites/default/files/Winners_Report_Bihar_2025_English.pdf#page=4">ADR Bihar report</a></td></tr></tbody></table></div>
 </section>
 <section class="mla-section" id="uttar-pradesh" aria-labelledby="up-heading">
 <h2 id="up-heading">Uttar Pradesh seat profiles</h2>

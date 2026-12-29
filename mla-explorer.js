@@ -5,9 +5,13 @@ async function loadAssemblyExplorer() {
   const seat = document.querySelector("#mla-seat");
   const status = document.querySelector("#mla-status");
   const insight = document.querySelector("#mla-insight");
-  const response = await fetch("assembly-results.json");
-  if (!response.ok) throw new Error("Could not load Assembly results");
-  const results = await response.json();
+  const files = ["assembly-results-1.json","assembly-results-2.json","assembly-results-3.json","assembly-results-4.json","assembly-results-5.json","assembly-results-6.json","assembly-results-7.json","assembly-results-8.json","assembly-results-9.json","assembly-results-10.json","assembly-results-11.json","assembly-results-12.json","assembly-results-13.json"];
+  const groups = await Promise.all(files.map(async (file) => {
+    const response = await fetch(file);
+    if (!response.ok) throw new Error("Could not load Assembly results");
+    return response.json();
+  }));
+  const results = Object.assign({}, ...groups);
   const incoming = new URLSearchParams(location.search);
   const number = new Intl.NumberFormat("en-IN");
   const display = (name) => name.replaceAll("_", " ");
@@ -69,7 +73,15 @@ async function loadAssemblyExplorer() {
     const profile = state.value === "Uttar_Pradesh" ? upProfiles[id] : undefined;
     const disclosure = document.createElement("p");
     if (profile) {
-      disclosure.append(link("View this seat’s affidavit disclosures, MLA profile and regional projects", "#" + profile));
+      const record = document.getElementById(profile);
+      const details = document.createElement("details");
+      details.open = true;
+      details.append(element("summary", "Verified affidavits, MLA profile and regional development"));
+      for (const element of record.querySelectorAll(":scope > p:not(:nth-child(3)), :scope > .mla-table, :scope > h4")) {
+        details.append(element.cloneNode(true));
+      }
+      disclosure.append(link("Open the permanent seat profile in this page", "#" + profile));
+      insight.append(details);
     } else {
       disclosure.append("Verified seat-level asset figures, case summaries and project milestones are unavailable here. Search the ", link("ECI affidavit portal", "https://affidavit.eci.gov.in/"), " using the state, seat and election year.");
     }
