@@ -17,6 +17,50 @@
 <meta name="theme-color" content="#123a2d">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="brand.css?v=1">
+<style>
+.home-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding-block: clamp(1.25rem, 3vw, 2rem);
+}
+.home-highlight {
+  min-width: 0;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--line, #d8e2da);
+  border-radius: 12px;
+  background: #fff;
+}
+.home-highlight--guides { grid-column: 1 / -1; scroll-margin-top: 1rem; }
+.home-highlight h2 {
+  margin: 0 0 .75rem;
+  font-family: var(--brand-font, system-ui), sans-serif;
+  font-size: clamp(1.22rem, 2.5vw, 1.65rem);
+  font-weight: 750;
+  line-height: 1.28;
+  letter-spacing: -.02em;
+  text-wrap: wrap;
+}
+.home-highlight h2 a { color: #175b42; text-decoration: none; }
+.home-highlight h2 a:hover, .home-highlight h2 a:focus-visible {
+  text-decoration: underline;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .15em;
+}
+.home-highlight p { margin: 0; color: var(--muted, #4e6259); font-size: .95rem; line-height: 1.6; }
+.home-highlight ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .35rem 1.25rem;
+  padding-inline-start: 1.2rem;
+  margin: .85rem 0 0;
+  line-height: 1.5;
+}
+.home-highlight li a { text-decoration-thickness: .07em; text-underline-offset: .15em; }
+@media (max-width: 620px) {
+  .home-highlights, .home-highlight ul { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
 </head>
 <body>
 <header class="mast"><div class="wrap top"><a class="brand" href="./"><img src="favicon.svg" width="34" height="34" alt=""><strong>Jagruk Voter</strong></a><nav aria-label="Main"><a href="#explore">Explore</a><a href="election-news.html">Election news</a><a href="uttar-pradesh-assembly.html">UP Assembly</a><a href="#constituency-guides">Guides</a><a href="parties.html">Party comparison</a><a href="states.html">States</a><a href="map.html">Map</a><a href="mp-performance.html">MPs</a><a href="mla-analysis.html">MLAs</a><a href="development.html">Development</a><a href="participation.html">Turnout</a><a href="answers.html">Answers</a></nav></div></header>
@@ -31,9 +75,11 @@
 <label>Constituency<select id="seat"></select></label>
 </form>
 </div></section>
-<section class="wrap sources" aria-labelledby="election-briefing-title"><h2 id="election-briefing-title"><a href="election-news.html">India Election Briefing</a></h2><p class="hint">Read the latest Assembly election news and find official voter information.</p></section>
-<section class="wrap sources" aria-labelledby="up-assembly-title"><h2 id="up-assembly-title"><a href="uttar-pradesh-assembly.html">Uttar Pradesh Assembly Election 2027</a></h2><p>Find your MLA and compare the 2022 results in Varanasi South and Gorakhpur Urban.</p></section>
-<section class="wrap sources" id="constituency-guides" aria-labelledby="guides-title"><h2 id="guides-title">Constituency guides</h2><p class="hint">Look up your MP, compare election results and check local project spending.</p><ul><li><a href="varanasi.html">Varanasi constituency</a></li><li><a href="wayanad.html">Wayanad constituency</a></li><li><a href="rae-bareli.html">Rae Bareli constituency</a></li><li><a href="new-delhi.html">New Delhi constituency</a></li></ul></section>
+<div class="wrap home-highlights">
+<section class="home-highlight" aria-labelledby="election-briefing-title"><h2 id="election-briefing-title"><a href="election-news.html">India Election Briefing</a></h2><p class="hint">Read the latest Assembly election news and find official voter information.</p></section>
+<section class="home-highlight" aria-labelledby="up-assembly-title"><h2 id="up-assembly-title"><a href="uttar-pradesh-assembly.html">Uttar Pradesh Assembly Election 2027</a></h2><p>Find your MLA and compare the 2022 results in Varanasi South and Gorakhpur Urban.</p></section>
+<section class="home-highlight home-highlight--guides" id="constituency-guides" aria-labelledby="guides-title"><h2 id="guides-title">Constituency guides</h2><p class="hint">Look up your MP, compare election results and check local project spending.</p><ul><li><a href="varanasi.html">Varanasi constituency</a></li><li><a href="wayanad.html">Wayanad constituency</a></li><li><a href="rae-bareli.html">Rae Bareli constituency</a></li><li><a href="new-delhi.html">New Delhi constituency</a></li></ul></section>
+</div>
 
 <section class="wrap sources" aria-labelledby="updates-title"><h2 id="updates-title">What’s new</h2><article><h3><a href="varanasi.html">Varanasi’s winning margin narrowed in 2024</a></h3><p class="hint">Narendra Modi won by 1,52,513 votes in 2024, down from 4,79,505 in 2019. The constituency guide compares turnout and links to candidate affidavits and local works.</p><p class="hint"><a href="https://www.adrindia.org/sites/default/files/Analysis_of_Vote_Share_Margin_Of_Victory_Lok_Sabha__2019.pdf#page=27">2019 results</a> · <a href="https://www.eci.gov.in/general-election-to-loksabha-2024-statistical-reports">2024 ECI reports</a></p></article></section>
 <section class="wrap results" aria-labelledby="seat-title">
